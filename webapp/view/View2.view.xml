@@ -1,0 +1,24 @@
+<mvc:View controllerName="com.demo.b70sapui5app30.controller.View2"
+    xmlns:mvc="sap.ui.core.mvc" displayBlock="true"
+    xmlns="sap.m"
+    xmlns:f="sap.ui.layout.form"
+    xmlns:core = "sap.ui.core">
+    <Page id="page2" title="Employee Details" showNavButton="true" navButtonPress="onNavBack">
+        <content>
+            <Panel id="idPanl">
+                <headerToolbar>
+                    <Toolbar id="idTlbr">
+                        <Title id="idTitl" text="Employee Details"></Title>
+                        <ToolbarSeparator id="idTlbrs"></ToolbarSeparator>
+                        <Button id="idbtn1" icon="sap-icon://edit" type="Emphasized" visible="false" press="onEdit"></Button>
+                        <!-- <Button id="idbtn2" icon="sap-icon://add-employee" type="Emphasized" visible="false"></Button> -->
+                        <Button id="idbtn2" icon="sap-icon://delete" type="Reject" visible="false" press="onDelete"></Button>
+                        <Button id="idbtn3" icon="sap-icon://display" type="Emphasized" visible="false"></Button>
+                        <Button id="idbtn4" icon="sap-icon://save" type="Accept" visible="false" press="onSave"></Button>
+                        <Button id="idbtn5" icon="sap-icon://reset" type="Reject" visible="false" press="onCanc"></Button>
+                    </Toolbar>
+                </headerToolbar>
+            </Panel>
+        </content>
+    </Page>
+</mvc:View>

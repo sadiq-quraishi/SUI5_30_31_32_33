@@ -1,0 +1,30 @@
+<core:FragmentDefinition xmlns="sap.m"
+xmlns:core = "sap.ui.core"
+    xmlns:f="sap.ui.layout.form">
+
+    <f:SimpleForm title ="Change Employee Details" id="idSF1" editable="true" layout="ResponsiveGridLayout" labelSpanL="4" labelSpanM="4" emptySpanL="3" emptySpanM="3" columnsL="3" columnsM="3">
+        <f:content>
+            <Label id="idlablE1" text="Employee Id" required="true"></Label>
+            <Input id="idIpE1" value="{Empid}"></Input>
+            <Label id="idlablN1" text="Employee Name" required="true"></Label>
+            <Input id="idIpN1" value="{Name}"></Input>
+            <Label id="idlablD1" text="Employee Designation" required="true"></Label>
+            <Input id="idIpD1" value="{Desig}"></Input>
+            <Label id="idlablS1" text="Employee Skill" required="true"></Label>
+            <Input id="idIpS1" value="{Skill}"></Input>
+            <Label id="idlablEm1" text="Employee Email" required="true"></Label>
+            <Input id="idIpEm1" value="{Email}"></Input>
+            <Label id="idlablP1" text="Employee Phone" required="true"></Label>
+            <Input id="idIpP1" value="{Phone}"></Input>
+            <Label id="idlablSl1" text="Employee Salary" required="true"></Label>
+            <Input id="idIpSl1" value="{Salary}"></Input>
+            <Label id="idlablDo1" text="Employee DOJ" required="true"></Label>
+            <DatePicker id="idIpDo1" value="{path:'Doj', formatter:'.f.formatDate'}"></DatePicker>
+            <!-- <DatePicker id="idIpDo1" value="{Doj}"></DatePicker> -->
+            <Label id="idlablSt1" text="Employee Status" required="true"></Label>
+            <Input id="idIpSt1" value="{Status}"></Input>
+            <Label id="idlablR1" text="Employee Rating" required="true"></Label>
+            <RatingIndicator id="idIpR1" value="{Rating}"></RatingIndicator>
+        </f:content>
+    </f:SimpleForm>
+</core:FragmentDefinition>

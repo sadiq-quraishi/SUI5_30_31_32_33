@@ -1,0 +1,175 @@
+<mvc:View controllerName="com.demo.b70sapui5app30.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc" displayBlock="true"
+    xmlns="sap.m"
+    xmlns:f="sap.ui.layout.form"
+    xmlns:core = "sap.ui.core">
+    <Page id="page" title="{i18n>title}">
+        <content>
+            <Panel id="idPanel" headerText="Search Employee" expandable="true" expanded="true">
+                <f:SimpleForm id="idSF" editable="true" layout="ResponsiveGridLayout" labelSpanL="4" labelSpanM="4" emptySpanL="3" emptySpanM="3" columnsL="3" columnsM="3">
+                    <f:content>
+                        <core:Title id="cTi1" text="Filters"></core:Title>
+                        <Label id="idF4" text="Employee ID"></Label>
+                        <Input id="idIf4" showValueHelp="true" valueHelpRequest="onPressF4"></Input>
+                        <Label id="idF4Name" text="Employee Name"></Label>
+                        <Input id="idIf4NVal" showValueHelp="true" valueHelpRequest="onPressF4"></Input>
+                        <Label id="idF4Desig" text="Employee Desig"></Label>
+                        <!-- <Input id="idIf4D" showValueHelp="true" valueHelpRequest="onPressF4"></Input> -->
+                        <ComboBox id="idIf4D">
+                            <items>
+                                <core:Item id="iDesig1" text="DEVELOPER" key="DEVELOPER"></core:Item>
+                                <core:Item id="iDesig2" text="SR DEVELOPER" key="SR DEVELOPER"></core:Item>
+                                <core:Item id="iDesig3" text="TEAM LEAD" key="TEAM LEAD"></core:Item>
+                                <core:Item id="iDesig4" text="MANAGER" key="MANAGER"></core:Item>
+                                <core:Item id="iDesig5" text="D MANAGER" key="D MANAGER"></core:Item>
+                                <core:Item id="iDesig6" text="CEO" key="CEO"></core:Item>
+                            </items>
+                        </ComboBox>
+                        <Label id="idF4DBack" text="Employee Desig Back"></Label>
+                        <ComboBox id="idIf4DBack" items="{/DesignationSet}">
+                            <items>
+                                <core:Item id="iDesigBack" text="{Desig}" key="{Desig}"></core:Item>
+                            </items>
+                        </ComboBox>
+                        <Label id="idF4Skill" text="Employee Skill"></Label>
+                        <!-- <Input id="idIf4S" showValueHelp="true" valueHelpRequest="onPressF4"></Input> -->
+                        <ComboBox id="idIf4S">
+                            <items>
+                                <core:Item id="idI1" text="ABAP" key="ABAP"></core:Item>
+                                <core:Item id="idI2" text="SAPUI5" key="SAPUI5"></core:Item>
+                                <core:Item id="idI3" text="JAVA" key="JAVA"></core:Item>
+                                <core:Item id="idI4" text="C" key="C"></core:Item>
+                            </items>
+                        </ComboBox>
+
+                        <Label id="idF4Salary" text="Employee Salary"></Label>
+                        <Select id="idCBsal">
+                            <core:Item id="idIC1" text="=" key="EQ"></core:Item>
+                            <core:Item id="idIC2" text="&lt;" key="LT"></core:Item>
+                            <core:Item id="idIC3" text="&gt;" key="GT"></core:Item>
+                            <core:Item id="idIC4" text="&lt;=" key="LE"></core:Item>
+                            <core:Item id="idIC5" text="&gt;=" key="GE"></core:Item>
+                        </Select>
+                        <Input id="idIf4Sl" showValueHelp="true" valueHelpRequest="onPressF4"></Input>
+                        <Label id="idF4Doj" text="Employee Date of Joining"></Label>
+                        <DatePicker id="idIf4Do"></DatePicker>
+
+                        <core:Title id="cTi2" text="Sort"></core:Title>
+                        <Label id="idLabl" text="Sort Field"></Label>
+                        <ComboBox id="idCbSort">
+                            <items>
+                                <core:Item id="idIS1" text="Employee ID" key="Empid"></core:Item>
+                                <core:Item id="idIS2" text="Employee Name" key="Name"></core:Item>
+                                <core:Item id="idIS3" text="Employee Desig" key="Desig"></core:Item>
+                                <core:Item id="idIS4" text="Employee Skill" key="Skill"></core:Item>
+                                <core:Item id="idIS5" text="Employee Salary" key="Salary"></core:Item>
+                                <core:Item id="idIS6" text="Employee Date of Joining" key="Doj"></core:Item>
+                                <core:Item id="idIS7" text="Rating" key="Rating"></core:Item>
+                            </items>
+                        </ComboBox>
+                        <Label id="idSortL" text="Sort Order"></Label>
+                        <RadioButtonGroup id="idRbG" columns="2" selectedIndex="-1">
+                            <buttons>
+                                <RadioButton id="idRb1" text="Ascending"></RadioButton>
+                                <RadioButton id="idRb2" text="Descending"></RadioButton>
+                            </buttons>
+                        </RadioButtonGroup>
+                        <!--                                           -->
+                        <core:Title id="cTi3" text="Group"></core:Title>
+                        <Label id="idLab2" text="Group Field"></Label>
+                        <ComboBox id="idCbGrp">
+                            <items>
+                                <core:Item id="idIg3" text="Employee Desig" key="Desig"></core:Item>
+                                <core:Item id="idIg4" text="Employee Skill" key="Skill"></core:Item>
+                            </items>
+                        </ComboBox>
+                        <Label id="idGrpL" text="Group Order"></Label>
+                        <RadioButtonGroup id="idRbG1" columns="2" selectedIndex="-1">
+                            <buttons>
+                                <RadioButton id="idRb3" text="Ascending"></RadioButton>
+                                <RadioButton id="idRb4" text="Descending"></RadioButton>
+                            </buttons>
+                        </RadioButtonGroup>
+                    </f:content>
+                </f:SimpleForm>
+
+                <FlexBox id="idFlbox" justifyContent="End">
+                    <Button id="idGo" text="Go" press="onGo" icon="sap-icon://accept" type="Accept"></Button>
+                    <Button id="idReject" text="Reject" press="onReject" icon="sap-icon://reset" type="Reject" class="sapUiTinyMarginBegin"></Button>
+                </FlexBox>
+
+            </Panel>
+
+            <ScrollContainer id="idScroll" vertical="true" horizontal="true">
+
+                <Table id="idTable1" items= "{/EmployeeSet}" mode="SingleSelectLeft">
+
+                    <headerToolbar>
+                        <Toolbar id="idToolBar">
+                            <Title id="idTitle" text="Employee List"></Title>
+                            <ToolbarSpacer id="idTbSp"></ToolbarSpacer>
+                            <Button id="idBtnHr" text="Create Employee" press="onCemp"></Button>
+                            <Button id="idBtnExl" icon="sap-icon://excel-attachment" press="onExl"></Button>
+                        </Toolbar>
+                    </headerToolbar>
+
+                    <columns>
+                        <Column id="idCol1" width="10rem">
+                            <Text id="idC1T" text="Employee Id"></Text>
+                        </Column>
+
+                        <Column id="idCol2" width="10rem">
+                            <Text id="idC2T" text="Name"></Text>
+                        </Column>
+                        <Column id="idCol3" width="10rem">
+                            <Text id="idC3T" text="Desig"></Text>
+                        </Column>
+                        <Column id="idCol4" width="10rem">
+                            <Text id="idC4T" text="Skill"></Text>
+                        </Column>
+                        <Column id="idCol5" width="15rem">
+                            <Text id="idC5T" text="Email"></Text>
+                        </Column>
+                        <Column id="idCol6" width="10rem">
+                            <Text id="idC6T" text="Phone No."></Text>
+                        </Column>
+                        <Column id="idCol7" width="10rem">
+                            <Text id="idC7T" text="Salary"></Text>
+                        </Column>
+                        <Column id="idCol8" width="30rem">
+                            <Text id="idC8T" text="Date of Joining"></Text>
+                        </Column>
+                        <Column id="idCol9" width="10rem">
+                            <Text id="idC9T" text="Rating"></Text>
+                        </Column>
+                        <Column id="idCol10" width="10rem">
+                            <Text id="idC10T" text="Status"></Text>
+                        </Column>
+                    </columns>
+
+                    <items>
+                        <ColumnListItem id="idCLI1" type="Active" press="onPressRow">
+                            <cells>
+                                <Text id="idCellT1" text="{Empid}"></Text>
+                                <Text id="idCellT2" text="{Name}"></Text>
+                                <Text id="idCellT4" text="{Desig}"></Text>
+                                <Text id="idCellT5" text="{Skill}"></Text>
+                                <!-- <ObjectStatus id="idCellT5" text="{Skill}" state="{path:'Skill', formatter:'.f.colorSkill'}"></ObjectStatus> -->
+                                <Text id="idCellT6" text="{Email}"></Text>
+                                <Text id="idCellT7" text="{Phone}"></Text>
+                                <Text id="idCellT8" text="{Salary}"></Text>
+                                <Text id="idCellT9" text="{path:'Doj', formatter:'.f.formatDate'}"></Text>
+                                <!-- <Text id="idCellT9" text="{Doj}"></Text> -->
+                                <!-- <Text id="idCellT10" text="{Rating}"></Text> -->
+                                <RatingIndicator id="idRi" value="{Rating}"></RatingIndicator>
+                                <!-- <ObjectStatus id="idCellT11" text="{Status}" state="{path:'Status', formatter:'.f.colorStatus'}"></ObjectStatus> -->
+                                <Text id="idCellT11" text="{Status}"></Text>
+                            </cells>
+                        </ColumnListItem>
+                    </items>
+
+                </Table>
+            </ScrollContainer>
+        </content>
+    </Page>
+</mvc:View>

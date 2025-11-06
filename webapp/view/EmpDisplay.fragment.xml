@@ -1,0 +1,29 @@
+<core:FragmentDefinition xmlns="sap.m"
+xmlns:core = "sap.ui.core"
+    xmlns:f="sap.ui.layout.form">
+
+    <f:SimpleForm title="Display Employee Details" id="idSF2" editable="true" layout="ResponsiveGridLayout" labelSpanL="4" labelSpanM="4" emptySpanL="3" emptySpanM="3" columnsL="3" columnsM="3">
+        <f:content>
+            <Label id="idlablE1z" text="Employee Id"></Label>
+            <Text id="idIpE1z" text="{Empid}"></Text>
+            <Label id="idlablN1z" text="Employee Name"></Label>
+            <Text id="idIpN1z" text="{Name}"></Text>
+            <Label id="idlablD1z" text="Employee Designation"></Label>
+            <Text id="idIpD1z" text="{Desig}"></Text>
+            <Label id="idlablS1z" text="Employee Skill"></Label>
+            <Text id="idIpS1z" text="{Skill}"></Text>
+            <Label id="idlablEm1z" text="Employee Email"></Label>
+            <Text id="idIpEm1z" text="{Email}"></Text>
+            <Label id="idlablP1z" text="Employee Phone"></Label>
+            <Text id="idIpP1z" text="{Phone}"></Text>
+            <Label id="idlablSl1z" text="Employee Salary"></Label>
+            <Text id="idIpSl1z" text="{Salary}"></Text>
+            <Label id="idlablDo1z" text="Employee DOJ"></Label>
+            <Text id="idIpDo1z" text="{path:'Doj', formatter:'.f.formatDate'}"></Text>
+            <Label id="idlablSt1z" text="Employee Status"></Label>
+            <Text id="idIpSt1z" text="{Status}"></Text>
+            <Label id="idlablR1z" text="Employee Rating"></Label>
+            <RatingIndicator id="idIpR1z" value="{Rating}" enabled="false"></RatingIndicator>
+        </f:content>
+    </f:SimpleForm>
+</core:FragmentDefinition>
